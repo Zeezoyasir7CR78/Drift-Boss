@@ -1,0 +1,6 @@
+{
+  "name": "Apex Courier: Drift & Delivery Arena",
+  "description": "A chaotic top-down arcade driving challenge where you drift around tight city blocks to pick up and drop off packages before the timer expires, chaining drifts for score multipliers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
